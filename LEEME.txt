@@ -10,3 +10,14 @@ paraguay_z13.pmtiles es el mapa de fondo de la app RutaClima (https://edudose.gi
   las que tocan el país.
 - Licencia: (c) colaboradores de OpenStreetMap (https://www.openstreetmap.org/copyright), bajo la Open Database License
   1.0 (https://opendatacommons.org/licenses/odbl/1-0/). Este recorte queda bajo esa misma licencia.
+
+Carpeta dir/: calles, esquinas y sitios
+---------------------------------------
+direcciones.json, esquinas.json y calles.bin son el índice con el que la app (¿Jahátapa?) busca direcciones y llega por
+las calles del barrio. No tienen números de casa.
+
+- De dónde salen: de OpenStreetMap (extracto de Geofabrik del 11 de noviembre de 2026) y, donde OpenStreetMap no trae el
+  nombre o la superficie de una calle, de la Cartografía Censal 2022 del Instituto Nacional de Estadística del Paraguay
+  (INE), usada bajo la Licencia de Uso de la Información Pública (Decreto 4064, Ley 5282/2014). El INE la declara
+  «meramente referencial» y no participa de esta app.
+- Licencia: es una base derivada de OpenStreetMap y queda bajo la Open Database License 1.0.
